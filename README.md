@@ -227,6 +227,7 @@ La API utiliza respuestas de error JSON y manejo centralizado de excepciones par
 ![Images_10_movimientos_3](images/movimientos_10_3.png)
 ![Images_10_movimientos_4](images/movimientos_10_4.png)
 ![Images_10_movimientos_5](images/movimientos_10_5.png)
+![Reporte_movimientos](images/reporte_movimientos.png)
 ![Swagger_movimientos](images/movimientos_swagger.png)
 
 ## Equipo
