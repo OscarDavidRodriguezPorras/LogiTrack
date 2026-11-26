@@ -199,4 +199,9 @@ public class MovimientoService {
         return bodegaRepository.findById(id)
                 .orElseThrow(() -> new ProductoNoEncontradoException("Bodega", id));
     }
+
+    @Transactional(readOnly = true)
+    public List<MovimientoResponse> listarRecientes(){
+        return movimientoRepository.findTop10ByOrderByFechaDesc().stream().map(movimientoMapper::toResponse).toList();
+    }
 }

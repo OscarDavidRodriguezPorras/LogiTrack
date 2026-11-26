@@ -1,5 +1,6 @@
 package com.s2.Logitrack.controller;
 
+import com.s2.Logitrack.dto.response.ReporteMovimientosResponse;
 import com.s2.Logitrack.dto.response.ResumenGeneralResponse;
 import com.s2.Logitrack.service.ReporteService;
 import lombok.RequiredArgsConstructor;
@@ -18,5 +19,10 @@ public class ReporteController {
     @GetMapping("/resumen")
     public ResponseEntity<ResumenGeneralResponse> resumen() {
         return ResponseEntity.ok(reporteService.resumenGeneral());
+    }
+
+    @GetMapping("/movimientos")
+    public ResponseEntity<ReporteMovimientosResponse> reporteMovimientos(){
+        return ResponseEntity.ok(reporteService.reporteMovimientos());
     }
 }

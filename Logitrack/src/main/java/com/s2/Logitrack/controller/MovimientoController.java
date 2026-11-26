@@ -53,4 +53,9 @@ public class MovimientoController {
     public ResponseEntity<MovimientoResponse> obtener(@PathVariable Long id) {
         return ResponseEntity.ok(movimientoService.obtener(id));
     }
+
+    @GetMapping("/recientes")
+    public ResponseEntity<List<MovimientoResponse>> listarRecientes(){
+        return ResponseEntity.ok(movimientoService.listarRecientes());
+    }
 }

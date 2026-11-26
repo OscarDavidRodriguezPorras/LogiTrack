@@ -220,6 +220,15 @@ La API utiliza respuestas de error JSON y manejo centralizado de excepciones par
 - `404 Not Found`: recurso inexistente.
 - `500 Internal Server Error`: error inesperado del servidor.
 
+## Imagenes Examen
+
+![Images_10_movimientos_1](images/movimientos_10_1.png)
+![Images_10_movimientos_2](images/movimientos_10_2.png)
+![Images_10_movimientos_3](images/movimientos_10_3.png)
+![Images_10_movimientos_4](images/movimientos_10_4.png)
+![Images_10_movimientos_5](images/movimientos_10_5.png)
+![Swagger_movimientos](images/movimientos_swagger.png)
+
 ## Equipo
 
 Proyecto académico / de desarrollo **LogiTrack S.A.**

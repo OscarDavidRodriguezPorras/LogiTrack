@@ -1,6 +1,7 @@
 package com.s2.Logitrack.repository;
 
 import com.s2.Logitrack.model.Movimiento;
+import com.s2.Logitrack.model.enums.tipomovimiento;
 import org.springframework.data.jpa.repository.EntityGraph;
 import org.springframework.data.jpa.repository.JpaRepository;
 
@@ -15,4 +16,8 @@ public interface MovimientoRepository extends JpaRepository<Movimiento, Long> {
 
     @EntityGraph(attributePaths = {"usuario", "bodegaOrigen", "bodegaDestino", "detalles", "detalles.producto"})
     List<Movimiento> findAllByOrderByFechaDesc();
+
+    @EntityGraph(attributePaths = {"usuario", "bodegaOrigen", "bodegaDestino", "detalles", "detalles.producto"})
+    List<Movimiento> findTop10ByOrderByFechaDesc();
+    long countByTipo(tipomovimiento tipo);
 }
